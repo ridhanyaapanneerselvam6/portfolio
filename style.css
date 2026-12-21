@@ -1,0 +1,212 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background: #f1f5f9;
+    color: #1e293b;
+    text-align: center;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #0f172a, #1e40af);
+    color: white;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #0f172a;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 12px 18px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #14b8a6;
+    color: white;
+    border-radius: 25px;
+}
+
+/* SECTIONS */
+
+section {
+    background: white;
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    min-height: 280px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.1);
+    border-top: 5px solid #14b8a6;
+    scroll-margin-top: 20px;
+}
+
+/* HEADINGS */
+
+h2 {
+    color: #1e40af;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #0f766e;
+}
+
+/* STUDENT IMAGE */
+
+img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #14b8a6;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* PARAGRAPH */
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #475569;
+}
+
+/* ACADEMIC TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+}
+
+th {
+    background: #1e40af;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #e0f2fe;
+}
+
+tr:hover {
+    background: #ccfbf1;
+}
+
+/* TECHNICAL SKILLS */
+
+ul {
+    display: inline-block;
+    text-align: left;
+    font-size: 19px;
+    line-height: 2;
+    color: #0f766e;
+}
+
+li:hover {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* PROJECTS */
+
+.project {
+    background: #eff6ff;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #14b8a6;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    background: #ccfbf1;
+}
+
+.project h3 {
+    color: #1e40af;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    color: white;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin: 4px;
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    section {
+        width: 92%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+
+    img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .project {
+        margin: 15px 0;
+    }
+}
